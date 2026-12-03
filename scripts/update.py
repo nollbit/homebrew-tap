@@ -67,11 +67,10 @@ class Monolepo < Formula
     resource("docker-credential-monolepo").stage do
       bin.install Dir["docker-credential-monolepo-*"].first => "docker-credential-monolepo"
     end
-    bin.install_symlink "monolepo" => "lore"
   end
 
   test do
-    assert_match "lore", shell_output("#{{bin}}/lore --version")
+    assert_match "lore", shell_output("#{{bin}}/monolepo lore --version")
   end
 end
 '''
