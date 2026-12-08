@@ -2,40 +2,40 @@
 class Monolepo < Formula
   desc "Command-line client for Monolepo, with the Lore client included"
   homepage "https://monolepo.com"
-  version "999"
+  version "1004"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://monolepo.com/tools/v/812ba087c9c48e6e6c77230839e013f9132397805ab02bb61a832a8c0c384e3b/monolepo-darwin-arm64"
-      sha256 "812ba087c9c48e6e6c77230839e013f9132397805ab02bb61a832a8c0c384e3b"
+      url "https://monolepo.com/tools/v/a27cc1d6ac30954c140f3fc4ded21bb41c1011188f1d4221164a52362b09bd79/monolepo-darwin-arm64"
+      sha256 "a27cc1d6ac30954c140f3fc4ded21bb41c1011188f1d4221164a52362b09bd79"
 
       resource "docker-credential-monolepo" do
-        url "https://monolepo.com/tools/v/27c3d0b917dc7b4f9c4dc4f435412236eeb23a03080f352d6fc98bf15f156472/docker-credential-monolepo-darwin-arm64"
-        sha256 "27c3d0b917dc7b4f9c4dc4f435412236eeb23a03080f352d6fc98bf15f156472"
+        url "https://monolepo.com/tools/v/05a625f05acd0726860c62655c19fa155bb561f0e6cb1ef83c1399264c420b87/docker-credential-monolepo-darwin-arm64"
+        sha256 "05a625f05acd0726860c62655c19fa155bb561f0e6cb1ef83c1399264c420b87"
       end
     end
   end
 
   on_linux do
     on_intel do
-      url "https://monolepo.com/tools/v/faf44d362361d0a1d139e7fd4967dbda01580bbe9e0c502a4340998a5aea643c/monolepo-linux-amd64"
-      sha256 "faf44d362361d0a1d139e7fd4967dbda01580bbe9e0c502a4340998a5aea643c"
+      url "https://monolepo.com/tools/v/b74d933efd326120b6c4010a0132a240df2eaa6eb98159d5cd89507cc73e45a2/monolepo-linux-amd64"
+      sha256 "b74d933efd326120b6c4010a0132a240df2eaa6eb98159d5cd89507cc73e45a2"
 
       resource "docker-credential-monolepo" do
-        url "https://monolepo.com/tools/v/3fdc5e9dc9070f8d3a9c90e6448d68c124f7b8de6bb69534cd505646c67c63eb/docker-credential-monolepo-linux-amd64"
-        sha256 "3fdc5e9dc9070f8d3a9c90e6448d68c124f7b8de6bb69534cd505646c67c63eb"
+        url "https://monolepo.com/tools/v/4013d465643a34a579e4a89aef759bb2ef0f5591314bae96eefcedda179310a8/docker-credential-monolepo-linux-amd64"
+        sha256 "4013d465643a34a579e4a89aef759bb2ef0f5591314bae96eefcedda179310a8"
       end
     end
 
     on_arm do
-      url "https://monolepo.com/tools/v/9ef0650e886acb163376ba899bb0519d1e74bc0cb04592c7f927b272eef7d7f8/monolepo-linux-arm64"
-      sha256 "9ef0650e886acb163376ba899bb0519d1e74bc0cb04592c7f927b272eef7d7f8"
+      url "https://monolepo.com/tools/v/2caef27e2917c5e46a208adce0e839391d2d94ef798c63a012544efc04558488/monolepo-linux-arm64"
+      sha256 "2caef27e2917c5e46a208adce0e839391d2d94ef798c63a012544efc04558488"
 
       resource "docker-credential-monolepo" do
-        url "https://monolepo.com/tools/v/645091c26371ca087aa8be08af881bf032070ca8449ecc5e383f0befa4d8c2b0/docker-credential-monolepo-linux-arm64"
-        sha256 "645091c26371ca087aa8be08af881bf032070ca8449ecc5e383f0befa4d8c2b0"
+        url "https://monolepo.com/tools/v/60bfa0738f1c9f18f0e862e99eaa490d34e2d9f284a688b91c7c3f0f42c02cdf/docker-credential-monolepo-linux-arm64"
+        sha256 "60bfa0738f1c9f18f0e862e99eaa490d34e2d9f284a688b91c7c3f0f42c02cdf"
       end
     end
   end
